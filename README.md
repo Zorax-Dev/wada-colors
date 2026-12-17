@@ -68,7 +68,7 @@ npx skills add Zorax-Dev/wada-colors --list
 ```bash
 git clone https://github.com/Zorax-Dev/wada-colors.git
 cd wada-colors
-python3 scripts/palette.py --selftest
+python3 skills/wada-colors/scripts/palette.py --selftest
 ```
 
 > [!TIP]
@@ -85,19 +85,19 @@ python3 scripts/palette.py --selftest
 - **Direct CLI usage:**
 ```bash
 # Website CSS tokens (light + dark)
-python3 scripts/palette.py --look calm,soft --hue teal
+python3 skills/wada-colors/scripts/palette.py --look calm,soft --hue teal
 
 # Dark-only UI tokens
-python3 scripts/palette.py --look tech,moody --theme dark
+python3 skills/wada-colors/scripts/palette.py --look tech,moody --theme dark
 
 # Non-web media (outfits, interiors, print, branding, ads, photo)
-python3 scripts/palette.py --look warm,cozy --tone light --swatches
+python3 skills/wada-colors/scripts/palette.py --look warm,cozy --tone light --swatches
 
 # Keep a brand hex and pair it with another hue
-python3 scripts/palette.py --look luxury --brand "#0f4c81" --with yellow
+python3 skills/wada-colors/scripts/palette.py --look luxury --brand "#0f4c81" --with yellow
 
 # Match around an existing garment, wall, or product color
-python3 scripts/palette.py --near "#4C5D3F" --look earthy --swatches
+python3 skills/wada-colors/scripts/palette.py --near "#4C5D3F" --look earthy --swatches
 ```
 
 ---
@@ -127,6 +127,7 @@ python3 scripts/palette.py --near "#4C5D3F" --look earthy --swatches
 
 <h2 id="credits">Credits</h2>
 
-- Palette dataset in `assets/palettes.csv`: [colorcombinations.org](https://colorcombinations.org) (CC BY 4.0) — 348 `wada-` plates from Sanzo Wada's *Dictionary of Color Combinations* (1933) and 30 original Japanese-inspired palettes.
+- Palette dataset in `skills/wada-colors/assets/palettes.csv`: [colorcombinations.org](https://colorcombinations.org) (CC BY 4.0) — 348 `wada-` plates from Sanzo Wada's *Dictionary of Color Combinations* (1933) and 30 original Japanese-inspired palettes.
 - Sanzo Wada plate digitisation: [mattdesl/dictionary-of-colour-combinations](https://github.com/mattdesl/dictionary-of-colour-combinations) (MIT).
 - Repository license: GNU General Public License v3.0 (`LICENSE`).
+
