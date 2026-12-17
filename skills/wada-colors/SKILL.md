@@ -97,7 +97,8 @@ Key flags:
 - `--brand` keeps their hex as `--primary`; `--near` finds palettes containing a close match (prefer `--near` for garments, products, and rooms).
 - `--slug NAME` reprints one specific palette; `-n 6` widens candidates if you want more variety to judge against the user's brief.
 - **No match:** drop `--hue`/`--with` or `--temp`/`--tone`/`--vividness` first, then drop one `--look`. **Never drop `--avoid`, `--brand`, or `--near` without asking.**
-- **Cannot run Python:** pick from [catalog.md](references/catalog.md). Do not load `assets/palettes.csv` directly into context, and ignore its `moods` and `dominant_hue` columns (use the script's OKLCH scoring instead).
+- **Web sandboxes (ChatGPT / Claude code execution):** if files sit flat in `/mnt/data/`, run `python3 /mnt/data/palette.py ...` (`palette.py` automatically finds `/mnt/data/palettes.csv`).
+- **Cannot run Python (e.g. Gemini Gems or chat-only):** pick from [catalog.md](references/catalog.md) or search `assets/palettes.csv` directly. Do not load the entire CSV into context unnecessarily, and ignore its `moods` and `dominant_hue` columns (use the rules in Step 2 and the reference guides instead).
 
 ## 4. Present
 

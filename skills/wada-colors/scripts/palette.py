@@ -8,7 +8,22 @@ import sys
 from math import atan2, cos, degrees, hypot, radians, sin
 from pathlib import Path
 
-CSV = Path(__file__).resolve().parent.parent / "assets" / "palettes.csv"
+def _find_csv():
+    here = Path(__file__).resolve().parent
+    for cand in (
+        here.parent / "assets" / "palettes.csv",
+        here / "palettes.csv",
+        here / "assets" / "palettes.csv",
+        Path.cwd() / "palettes.csv",
+        Path.cwd() / "assets" / "palettes.csv",
+        Path("/mnt/data/palettes.csv"),
+    ):
+        if cand.is_file():
+            return cand
+    return here.parent / "assets" / "palettes.csv"
+
+
+CSV = _find_csv()
 HEX = re.compile(r"#[0-9a-fA-F]{6}")
 
 HUES = {

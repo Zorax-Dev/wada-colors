@@ -74,6 +74,15 @@ python3 skills/wada-colors/scripts/palette.py --selftest
 > [!TIP]
 > Add `-y` to skip confirmation prompts, or `-p` to force project-level install. Python 3 standard library only, no extra packages needed.
 
+### Web apps (Claude, ChatGPT, Gemini)
+
+| Platform | Setup |
+|---|---|
+| **Claude.ai (Skills)** | Enable Code Execution and Skills in Settings, then upload [wada-colors.zip](web/wada-colors.zip) under **Settings > Customize > Skills > Upload a skill** |
+| **Claude.ai (Projects)** | Paste [INSTRUCTIONS.txt](web/INSTRUCTIONS.txt) into Project Instructions and upload `skills/wada-colors/assets/palettes.csv` + [wada-colors-knowledge.txt](web/wada-colors-knowledge.txt) |
+| **ChatGPT Web (GPTs / Projects)** | Paste [INSTRUCTIONS.txt](web/INSTRUCTIONS.txt), enable **Code Interpreter**, and upload `skills/wada-colors/scripts/palette.py`, `skills/wada-colors/assets/palettes.csv`, and [wada-colors-knowledge.txt](web/wada-colors-knowledge.txt) |
+| **Gemini Web (Gems)** | Create a Gem, paste [INSTRUCTIONS.txt](web/INSTRUCTIONS.txt), and upload `skills/wada-colors/assets/palettes.csv` + [wada-colors-knowledge.txt](web/wada-colors-knowledge.txt) under **Knowledge** |
+
 ---
 
 <h2 id="usage">
