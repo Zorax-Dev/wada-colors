@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="72" viewBox="0 0 520 72" role="img" aria-label="wada-colors swatch strip">
+  <rect x="0" y="8" width="60" height="56" rx="4" fill="#1B2A4E"/>
+  <rect x="65" y="8" width="60" height="56" rx="4" fill="#9A2A2A"/>
+  <rect x="130" y="8" width="60" height="56" rx="4" fill="#F4EEE0" stroke="#D8D1C2" stroke-width="1"/>
+  <rect x="195" y="8" width="60" height="56" rx="4" fill="#3A7D7B"/>
+  <rect x="260" y="8" width="60" height="56" rx="4" fill="#D4AF37"/>
+  <rect x="325" y="8" width="60" height="56" rx="4" fill="#4C5D3F"/>
+  <rect x="390" y="8" width="60" height="56" rx="4" fill="#EBA6B4"/>
+  <rect x="455" y="8" width="60" height="56" rx="4" fill="#5E4A8C"/>
+</svg>

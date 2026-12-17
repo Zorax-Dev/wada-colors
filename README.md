@@ -1,2 +1,132 @@
-# wada-colors
-A skill for AI agents to get proper colour pallets according users need and feel. It uses senzo wada's colour dictionary to bet best matching colour pallets  which kill ai look
+<p align="center">
+  <img src="assets/banner.svg" width="420" alt="wada-colors swatches" />
+</p>
+<p align="center">
+  <em>~ Real palettes. Never generic AI colors.</em>
+</p>
+<p align="center">
+  An agent skill that picks from 378 Sanzo Wada and Japanese palettes based on what you are making and how you want it to feel
+</p>
+
+<p align="center">
+  <a href="https://github.com/Zorax-Dev/wada-colors">
+    <img src="https://img.shields.io/github/stars/Zorax-Dev/wada-colors?style=flat-square&color=FDF4EC&label=Stars" />
+  </a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Palettes-378-1B2A4E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Contrast-WCAG%20AA-3A7D7B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Source-Sanzo%20Wada-9A2A2A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Install-npx%20skills-5E4A8C?style=flat-square" />
+</p>
+<p align="center">
+  <a href="#installation">Installation</a>
+  -
+  <a href="#usage">Usage</a>
+  -
+  <a href="#options">Options</a>
+  -
+  <a href="#credits">Credits</a>
+</p>
+
+---
+
+<h2 id="installation">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Lexend&weight=900&size=28&pause=1000&color=1B2A4E&width=435&height=41&lines=INSTALLATION" alt="Typing SVG" /></a>
+</h2>
+
+Install with `npx skills` directly from GitHub (`Zorax-Dev/wada-colors`). Once installed, it indexes on [skills.sh](https://skills.sh) automatically.
+
+- **Install to current project**
+```bash
+npx skills add Zorax-Dev/wada-colors
+```
+
+- **Install globally (all projects)**
+```bash
+npx skills add Zorax-Dev/wada-colors -g
+```
+
+- **Install for specific agents (Antigravity, Claude Code, Cursor, Codex, etc.)**
+```bash
+# Antigravity only (global)
+npx skills add Zorax-Dev/wada-colors -g -a antigravity
+
+# Pick multiple agents
+npx skills add Zorax-Dev/wada-colors -g -a antigravity claude-code cursor
+
+# Install for all detected agents without prompts
+npx skills add Zorax-Dev/wada-colors -g --all
+```
+
+Supported `-a` agent names include `antigravity`, `claude-code`, `cursor`, `codex`, `gemini-cli`, `opencode`, and `github-copilot` (or `*` for all).
+
+- **Preview skill before installing or clone manually**
+```bash
+npx skills add Zorax-Dev/wada-colors --list
+```
+```bash
+git clone https://github.com/Zorax-Dev/wada-colors.git
+cd wada-colors
+python3 scripts/palette.py --selftest
+```
+
+> [!TIP]
+> Add `-y` to skip confirmation prompts, or `-p` to force project-level install. Python 3 standard library only, no extra packages needed.
+
+---
+
+<h2 id="usage">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Lexend+Giga&weight=900&size=29&pause=1000&color=1B2A4E&width=435&height=43&lines=USAGE" alt="Typing SVG" /></a>
+</h2>
+
+- **With an AI agent:** tell it what you are building and how it should feel (calm, cozy, dark and moody, vintage, trustworthy, playful, etc.). It keeps Sanzo Wada's original hexes intact and outputs CSS tokens or plain swatches.
+
+- **Direct CLI usage:**
+```bash
+# Website CSS tokens (light + dark)
+python3 scripts/palette.py --look calm,soft --hue teal
+
+# Dark-only UI tokens
+python3 scripts/palette.py --look tech,moody --theme dark
+
+# Non-web media (outfits, interiors, print, branding, ads, photo)
+python3 scripts/palette.py --look warm,cozy --tone light --swatches
+
+# Keep a brand hex and pair it with another hue
+python3 scripts/palette.py --look luxury --brand "#0f4c81" --with yellow
+
+# Match around an existing garment, wall, or product color
+python3 scripts/palette.py --near "#4C5D3F" --look earthy --swatches
+```
+
+---
+
+<h2 id="options">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Lexend+Giga&weight=900&size=29&pause=1000&color=1B2A4E&width=435&height=43&lines=OPTIONS" alt="Typing SVG" /></a>
+</h2>
+
+- **Available looks (`--look`):** `calm`, `soft`, `minimal`, `luxury`, `trustworthy`, `tech`, `earthy`, `fresh`, `playful`, `energetic`, `bold`, `warm`, `cool`, `romantic`, `moody`, `vintage` (plus synonyms like `cozy`, `nordic`, `retro`, `pastel`, `dark`, `autumn`, `bridal`)
+
+| Flag | Values / Purpose |
+|---|---|
+| `--look` | Comma list of moods or synonyms (`cozy,warm`, `trustworthy,minimal`) |
+| `--hue` | `red`, `orange`, `brown`, `yellow`, `green`, `teal`, `blue`, `purple`, `pink` |
+| `--with` | Require a second hue alongside `--hue` or `--brand` |
+| `--avoid` | Exclude one or more hues |
+| `--temp` | `warm`, `cool`, `neutral` |
+| `--tone` | `light`, `dark`, `balanced` |
+| `--vividness` | `muted`, `balanced`, `vivid` |
+| `--colors` | Exact palette size: `2`, `3`, or `4` |
+| `--theme` | CSS output mode: `both`, `light`, `dark` |
+| `--brand` | Keep your `#rrggbb` color as `--primary` |
+| `--near` | Find palettes containing a color close to `#rrggbb` |
+| `--swatches` | Plain color names, hexes, area roles, and readable text pairs |
+
+---
+
+<h2 id="credits">Credits</h2>
+
+- Palette dataset in `assets/palettes.csv`: [colorcombinations.org](https://colorcombinations.org) (CC BY 4.0) — 348 `wada-` plates from Sanzo Wada's *Dictionary of Color Combinations* (1933) and 30 original Japanese-inspired palettes.
+- Sanzo Wada plate digitisation: [mattdesl/dictionary-of-colour-combinations](https://github.com/mattdesl/dictionary-of-colour-combinations) (MIT).
+- Repository license: GNU General Public License v3.0 (`LICENSE`).
