@@ -75,10 +75,11 @@ python3 skills/wada-colors/scripts/palette.py --selftest
 
 | Platform | Setup |
 |---|---|
-| **Claude.ai (Skills)** | Enable Code Execution and Skills in Settings, then upload [wada-colors.zip](web/wada-colors.zip) under **Settings > Customize > Skills > Upload a skill** |
-| **Claude.ai (Projects)** | Paste [INSTRUCTIONS.txt](web/INSTRUCTIONS.txt) into Project Instructions and upload `skills/wada-colors/assets/palettes.csv` + [wada-colors-knowledge.txt](web/wada-colors-knowledge.txt) |
-| **ChatGPT Web (GPTs / Projects)** | Paste [INSTRUCTIONS.txt](web/INSTRUCTIONS.txt), enable **Code Interpreter**, and upload `skills/wada-colors/scripts/palette.py`, `skills/wada-colors/assets/palettes.csv`, and [wada-colors-knowledge.txt](web/wada-colors-knowledge.txt) |
-| **Gemini Web (Gems)** | Create a Gem, paste [INSTRUCTIONS.txt](web/INSTRUCTIONS.txt), and upload `skills/wada-colors/assets/palettes.csv` + [wada-colors-knowledge.txt](web/wada-colors-knowledge.txt) under **Knowledge** |
+| **Claude.ai (Skills)** | Enable Code Execution and Skills in Settings, then upload [wada-colors.zip](web-apps/wada-colors.zip) under **Settings > Customize > Skills > Upload a skill** |
+| **Claude.ai (Projects)** | Paste [INSTRUCTIONS.txt](web-apps/INSTRUCTIONS.txt) into Project Instructions and upload `skills/wada-colors/assets/palettes.csv` + [wada-colors-knowledge.txt](web-apps/wada-colors-knowledge.txt) |
+| **ChatGPT Web (GPTs / Projects)** | Paste [INSTRUCTIONS.txt](web-apps/INSTRUCTIONS.txt), enable **Code Interpreter**, and upload `skills/wada-colors/scripts/palette.py`, `skills/wada-colors/assets/palettes.csv`, and [wada-colors-knowledge.txt](web-apps/wada-colors-knowledge.txt) |
+| **Gemini Web (Skills)** | Upload the script free [wada-colors-gemini.zip](web-apps/gemini/wada-colors-gemini.zip) (or the [folder](web-apps/gemini/wada-colors)) under **Customize > Skills > Upload** |
+| **Gemini Web (Gems)** | Create a Gem, paste [INSTRUCTIONS.txt](web-apps/INSTRUCTIONS.txt), and upload `skills/wada-colors/assets/palettes.csv` + [wada-colors-knowledge.txt](web-apps/wada-colors-knowledge.txt) under **Knowledge** |
 
 <br />
 
